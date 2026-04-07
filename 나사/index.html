@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASA Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🚀 NASA Explorer</h1>
+        <nav class="tabs">
+            <button class="tab-btn active" onclick="openTab('apod-tab')">우주 사진</button>
+            <button class="tab-btn" onclick="openTab('neo-tab')">근접 소행성</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="apod-tab" class="tab-content active">
+            <div class="controls">
+                <label for="apod-date">날짜 선택:</label>
+                <input type="date" id="apod-date">
+            </div>
+            <div id="apod-container" class="loading">데이터를 불러오는 중...</div>
+        </section>
+
+        <section id="neo-tab" class="tab-content">
+            <h2>오늘 지구를 지나가는 소행성</h2>
+            <div id="neo-list">
+                </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
